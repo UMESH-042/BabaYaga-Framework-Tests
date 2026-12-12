@@ -1,0 +1,13 @@
+{
+  "name": "babayaga-nuxt",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "generate": "nuxt generate"
+  },
+  "dependencies": {
+    "nuxt": "^3.15.0",
+    "vue": "^3.5.0"
+  }
+}
